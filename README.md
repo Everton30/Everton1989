@@ -1,4 +1,6 @@
-<img width="1200" height="630" alt="open-graph-the-seven-deadly-sins-knights-of-britannia" src="https://github.com/user-attachments/assets/97546c97-7b15-4cc2-a9f9-12583466ecbc" /> The Seven Deadly Sins Knights of Britannia Port PC
+<img width="1200" height="630" alt="open-graph-the-seven-deadly-sins-knights-of-britannia" src="https://github.com/user-attachments/assets/97546c97-7b15-4cc2-a9f9-12583466ecbc" /> 
+The Seven Deadly Sins Knights of Britannia Port PC
+
 Para Extrair O PKG Usar O PkgEditor-0.3.1
 Para jogar: dois cliques em "Knights of Britannia - Everton1989.exe".
 - O jogo é a pasta CUSA08054 ao lado desta pasta. Se ele for para outro lugar, escreva o caminho dele em game_dir.txt, nesta pasta.
