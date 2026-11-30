@@ -1,4 +1,4 @@
-<img width="1200" height="630" alt="open-graph-the-seven-deadly-sins-knights-of-britannia" src="https://github.com/user-attachments/assets/97546c97-7b15-4cc2-a9f9-12583466ecbc" /> PC - Everton1989 (port nativo sobre o ps4_core)
+<img width="1200" height="630" alt="open-graph-the-seven-deadly-sins-knights-of-britannia" src="https://github.com/user-attachments/assets/97546c97-7b15-4cc2-a9f9-12583466ecbc" /> The Seven Deadly Sins Knights of Britannia Port PC
 
 Para jogar: dois cliques em "Knights of Britannia - Everton1989.exe".
 
